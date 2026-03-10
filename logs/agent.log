@@ -1,0 +1,98 @@
+2026-03-10 12:53:07.078 | INFO     | app.api.routes:upload_pdf:13 - File path received: ui/data/
+2026-03-10 12:53:07.079 | INFO     | app.rag.document_loader:load_pdf:6 - Loading PDF: ui/data/
+2026-03-10 12:53:07.080 | ERROR    | app.rag.document_loader:load_pdf:20 - Error loading PDF: File path ui/data/ is not a valid file or url
+2026-03-10 12:53:07.081 | INFO     | app.api.routes:upload_pdf:16 - Docs loaded: 0
+2026-03-10 12:53:07.081 | INFO     | app.rag.chunking:chunk_documents:6 - Starting document chunking
+2026-03-10 12:53:07.082 | INFO     | app.rag.chunking:chunk_documents:17 - Created 0 chunks
+2026-03-10 12:53:07.085 | INFO     | app.api.routes:upload_pdf:19 - Chunks created: 0
+2026-03-10 12:53:07.086 | INFO     | app.rag.vector_store:store_documents:13 - Storing documents in vector database
+2026-03-10 12:53:07.088 | INFO     | app.rag.embedding:embed_documents:24 - Generating embeddings for documents
+2026-03-10 12:53:07.129 | ERROR    | app.rag.vector_store:store_documents:33 - Vector store error: Expected Embeddings to be non-empty list or numpy array, got [] in add.
+2026-03-10 12:53:39.982 | INFO     | app.api.routes:upload_pdf:13 - File path received: /ui/data/
+2026-03-10 12:53:39.983 | INFO     | app.rag.document_loader:load_pdf:6 - Loading PDF: /ui/data/
+2026-03-10 12:53:39.986 | ERROR    | app.rag.document_loader:load_pdf:20 - Error loading PDF: File path /ui/data/ is not a valid file or url
+2026-03-10 12:53:39.986 | INFO     | app.api.routes:upload_pdf:16 - Docs loaded: 0
+2026-03-10 12:53:39.987 | INFO     | app.rag.chunking:chunk_documents:6 - Starting document chunking
+2026-03-10 12:53:39.988 | INFO     | app.rag.chunking:chunk_documents:17 - Created 0 chunks
+2026-03-10 12:53:39.989 | INFO     | app.api.routes:upload_pdf:19 - Chunks created: 0
+2026-03-10 12:53:39.990 | INFO     | app.rag.vector_store:store_documents:13 - Storing documents in vector database
+2026-03-10 12:53:39.991 | INFO     | app.rag.embedding:embed_documents:24 - Generating embeddings for documents
+2026-03-10 12:53:39.999 | ERROR    | app.rag.vector_store:store_documents:33 - Vector store error: Expected Embeddings to be non-empty list or numpy array, got [] in add.
+2026-03-10 12:54:23.874 | INFO     | app.api.routes:upload_pdf:13 - File path received: llm.pdf
+2026-03-10 12:54:23.875 | INFO     | app.rag.document_loader:load_pdf:6 - Loading PDF: llm.pdf
+2026-03-10 12:54:23.876 | ERROR    | app.rag.document_loader:load_pdf:20 - Error loading PDF: File path llm.pdf is not a valid file or url
+2026-03-10 12:54:23.876 | INFO     | app.api.routes:upload_pdf:16 - Docs loaded: 0
+2026-03-10 12:54:23.878 | INFO     | app.rag.chunking:chunk_documents:6 - Starting document chunking
+2026-03-10 12:54:23.880 | INFO     | app.rag.chunking:chunk_documents:17 - Created 0 chunks
+2026-03-10 12:54:23.881 | INFO     | app.api.routes:upload_pdf:19 - Chunks created: 0
+2026-03-10 12:54:23.882 | INFO     | app.rag.vector_store:store_documents:13 - Storing documents in vector database
+2026-03-10 12:54:23.883 | INFO     | app.rag.embedding:embed_documents:24 - Generating embeddings for documents
+2026-03-10 12:54:23.890 | ERROR    | app.rag.vector_store:store_documents:33 - Vector store error: Expected Embeddings to be non-empty list or numpy array, got [] in add.
+2026-03-10 12:55:14.973 | INFO     | app.api.routes:upload_pdf:13 - File path received: data/llm.pdf
+2026-03-10 12:55:14.974 | INFO     | app.rag.document_loader:load_pdf:6 - Loading PDF: data/llm.pdf
+2026-03-10 12:55:14.975 | ERROR    | app.rag.document_loader:load_pdf:20 - Error loading PDF: File path data/llm.pdf is not a valid file or url
+2026-03-10 12:55:14.976 | INFO     | app.api.routes:upload_pdf:16 - Docs loaded: 0
+2026-03-10 12:55:14.977 | INFO     | app.rag.chunking:chunk_documents:6 - Starting document chunking
+2026-03-10 12:55:14.978 | INFO     | app.rag.chunking:chunk_documents:17 - Created 0 chunks
+2026-03-10 12:55:14.978 | INFO     | app.api.routes:upload_pdf:19 - Chunks created: 0
+2026-03-10 12:55:14.979 | INFO     | app.rag.vector_store:store_documents:13 - Storing documents in vector database
+2026-03-10 12:55:14.980 | INFO     | app.rag.embedding:embed_documents:24 - Generating embeddings for documents
+2026-03-10 12:55:14.987 | ERROR    | app.rag.vector_store:store_documents:33 - Vector store error: Expected Embeddings to be non-empty list or numpy array, got [] in add.
+2026-03-10 12:57:53.495 | INFO     | app.api.routes:upload_pdf:13 - File path received: E:\python2\ai-agent-assistant\data\The-Vastu-Shastra.pdf
+2026-03-10 12:57:53.498 | INFO     | app.rag.document_loader:load_pdf:6 - Loading PDF: E:\python2\ai-agent-assistant\data\The-Vastu-Shastra.pdf
+2026-03-10 12:58:00.898 | INFO     | app.rag.document_loader:load_pdf:14 - Loaded 81 pages
+2026-03-10 12:58:00.899 | INFO     | app.api.routes:upload_pdf:16 - Docs loaded: 81
+2026-03-10 12:58:00.899 | INFO     | app.rag.chunking:chunk_documents:6 - Starting document chunking
+2026-03-10 12:58:00.931 | INFO     | app.rag.chunking:chunk_documents:17 - Created 463 chunks
+2026-03-10 12:58:00.931 | INFO     | app.api.routes:upload_pdf:19 - Chunks created: 463
+2026-03-10 12:58:00.932 | INFO     | app.rag.vector_store:store_documents:13 - Storing documents in vector database
+2026-03-10 12:58:00.933 | INFO     | app.rag.embedding:embed_documents:24 - Generating embeddings for documents
+2026-03-10 12:59:02.705 | INFO     | app.rag.vector_store:store_documents:29 - Stored 463 documents
+2026-03-10 12:59:10.197 | INFO     | app.api.routes:ask_agent:28 - Received question: hi
+2026-03-10 12:59:10.197 | INFO     | app.agent_controller:run_agent:25 - Agent received query: hi
+2026-03-10 12:59:10.198 | INFO     | app.agent_controller:run_agent:53 - Using web search tool
+2026-03-10 12:59:10.199 | INFO     | app.tools.search:web_search:14 - Web search tool called with query: hi
+2026-03-10 13:00:10.831 | INFO     | app.api.routes:ask_agent:28 - Received question: what is vastu
+2026-03-10 13:00:10.834 | INFO     | app.agent_controller:run_agent:25 - Agent received query: what is vastu
+2026-03-10 13:00:10.835 | INFO     | app.agent_controller:run_agent:53 - Using web search tool
+2026-03-10 13:00:10.836 | INFO     | app.tools.search:web_search:14 - Web search tool called with query: what is vastu
+2026-03-10 13:00:51.414 | INFO     | app.api.routes:ask_agent:28 - Received question: What is an LLM?
+2026-03-10 13:00:51.415 | INFO     | app.agent_controller:run_agent:25 - Agent received query: What is an LLM?
+2026-03-10 13:00:51.416 | INFO     | app.agent_controller:run_agent:53 - Using web search tool
+2026-03-10 13:00:51.416 | INFO     | app.tools.search:web_search:14 - Web search tool called with query: What is an LLM?
+2026-03-10 13:03:37.989 | INFO     | app.api.routes:ask_agent:28 - Received question: calculate 25 * 14
+2026-03-10 13:03:37.990 | INFO     | app.agent_controller:run_agent:25 - Agent received query: calculate 25 * 14
+2026-03-10 13:03:37.991 | INFO     | app.agent_controller:run_agent:31 - Using calculator tool
+2026-03-10 13:03:37.992 | INFO     | app.tools.calculator:calculate:5 - Calculator tool called with: calculate 25 * 14
+2026-03-10 13:03:47.187 | INFO     | app.api.routes:ask_agent:28 - Received question: calculate 25 * 14
+2026-03-10 13:03:47.188 | INFO     | app.agent_controller:run_agent:25 - Agent received query: calculate 25 * 14
+2026-03-10 13:03:47.190 | INFO     | app.agent_controller:run_agent:31 - Using calculator tool
+2026-03-10 13:03:47.190 | INFO     | app.tools.calculator:calculate:5 - Calculator tool called with: calculate 25 * 14
+2026-03-10 13:03:48.743 | INFO     | app.api.routes:ask_agent:28 - Received question: calculate 25 * 14
+2026-03-10 13:03:48.744 | INFO     | app.agent_controller:run_agent:25 - Agent received query: calculate 25 * 14
+2026-03-10 13:03:48.745 | INFO     | app.agent_controller:run_agent:31 - Using calculator tool
+2026-03-10 13:03:48.745 | INFO     | app.tools.calculator:calculate:5 - Calculator tool called with: calculate 25 * 14
+2026-03-10 13:04:05.617 | INFO     | app.api.routes:ask_agent:28 - Received question: 25 * 14
+2026-03-10 13:04:05.622 | INFO     | app.agent_controller:run_agent:25 - Agent received query: 25 * 14
+2026-03-10 13:04:05.623 | INFO     | app.agent_controller:run_agent:31 - Using calculator tool
+2026-03-10 13:04:05.624 | INFO     | app.tools.calculator:calculate:5 - Calculator tool called with: 25 * 14
+2026-03-10 13:06:13.230 | INFO     | app.api.routes:upload_pdf:13 - File path received: E:\python2\ai-agent-assistant\data\llm.pdf
+2026-03-10 13:06:13.231 | INFO     | app.rag.document_loader:load_pdf:6 - Loading PDF: E:\python2\ai-agent-assistant\data\llm.pdf
+2026-03-10 13:06:13.589 | INFO     | app.rag.document_loader:load_pdf:14 - Loaded 10 pages
+2026-03-10 13:06:13.589 | INFO     | app.api.routes:upload_pdf:16 - Docs loaded: 10
+2026-03-10 13:06:13.590 | INFO     | app.rag.chunking:chunk_documents:6 - Starting document chunking
+2026-03-10 13:06:13.593 | INFO     | app.rag.chunking:chunk_documents:17 - Created 43 chunks
+2026-03-10 13:06:13.593 | INFO     | app.api.routes:upload_pdf:19 - Chunks created: 43
+2026-03-10 13:06:13.594 | INFO     | app.rag.vector_store:store_documents:13 - Storing documents in vector database
+2026-03-10 13:06:13.594 | INFO     | app.rag.embedding:embed_documents:24 - Generating embeddings for documents
+2026-03-10 13:06:21.005 | INFO     | app.rag.vector_store:store_documents:29 - Stored 43 documents
+2026-03-10 13:06:52.315 | INFO     | app.api.routes:ask_agent:28 - Received question: what is llm from the uploaded document?
+2026-03-10 13:06:52.319 | INFO     | app.agent_controller:run_agent:25 - Agent received query: what is llm from the uploaded document?
+2026-03-10 13:06:52.319 | INFO     | app.agent_controller:run_agent:42 - Using vector search tool
+2026-03-10 13:06:52.320 | INFO     | app.tools.vector_search:search_knowledge_base:6 - Knowledge base search called with query: what is llm from the uploaded document?
+2026-03-10 13:06:52.321 | INFO     | app.rag.vector_store:search_documents:37 - Searching for: what is llm from the uploaded document?
+2026-03-10 13:06:52.322 | INFO     | app.rag.embedding:embed_text:8 - Generating embedding
+2026-03-10 13:08:30.655 | INFO     | app.api.routes:ask_agent:28 - Received question: what is a token?
+2026-03-10 13:08:30.657 | INFO     | app.agent_controller:run_agent:25 - Agent received query: what is a token?
+2026-03-10 13:08:30.658 | INFO     | app.agent_controller:run_agent:53 - Using web search tool
+2026-03-10 13:08:30.659 | INFO     | app.tools.search:web_search:14 - Web search tool called with query: what is a token?
